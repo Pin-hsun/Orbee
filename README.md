@@ -2,6 +2,8 @@
 
 Orbee is an app that enhances self-esteem through strengths-based journaling. It pairs an AI-powered journaling chatbot with a gamified social space where peers recognize each other's strengths.
 
+website: [app.orbee.space](https://app.orbee.space/)
+
 ## System Overview
 
 Our application includes two modules: AI-powered strengths-based journaling and gamified social interaction. In the journaling module, a chatbot guides users to reflect on a difficult experience and recognize the strengths they showed in handling it. In the social interaction module, users can share these reflections with peers, who respond with short, strength-focused feedback. Each response becomes a reward in the form of a universe creature, Orbee, that users can collect and display, which encourages continued use.
